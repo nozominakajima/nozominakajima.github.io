@@ -1,36 +1,60 @@
 ---
 output:
   html_document: 
-    toc: true
-    toc_float: true
+    toc: false
+    toc_float: false
 ---
 
 <link rel="stylesheet" href="styles.css" type="text/css">
 <div style="line-height: 1.5em;">
 &nbsp;
  
-### Working Papers
 
-[Evidence-Based Decisions and Education Policymakers.](files/nakajima_policymaker.pdf)
+[Robot Demonstration Videos Should Include Transparency Disclosures](https://arxiv.org/pdf/2611.18982)  
+*Advances in Neural Information Processing Systems (NeurIPS)*. 2026.
+ 
+  + [Project website](https://pages.rai-inst.com/robot-demo-video-project-page/)
 
 ***
 
-[Promoting Parental Involvement in Schools: Evidence From Two Randomized Experiments.](files/parenting_mexico.pdf) 
-(with Barrera-Osorio, F., Gertler, P. & Patrinos, H.)
+[Worker Preferences for Humanoid Robot Safety in the United States](https://ieeexplore.ieee.org/document/11753875)  
+(with Diaz-Linhart, Y., Lynch, C., Ibrahim, Z. & Reynolds-Cuéllar, P.)  
+*IEEE Robotics and Automation Letters*. 2026.
+
+
+***
+
+[Dull, Dirty, Dangerous: Understanding the Past, Present, and Future of a Key Motivation for Robotics](https://dl.acm.org/doi/10.1145/3757279.3785574)  
+(with Reynolds-Cuéllar, P., Lynch, C. & Darling, K.)  
+*Proceedings of the 21st ACM/IEEE International Conference on Human-Robot Interaction*. 2026.
+
+  + Media coverage: [IEEE Spectrum](https://spectrum.ieee.org/dull-dirty-dangerous-robots)
+  
+***
+
+[Parental Resources and Child Development: Evidence from Rural Indonesia](https://www.journals.uchicago.edu/doi/abs/10.1086/744126)  
+(with Hasan, A. & Rangel, M.)  
+*Economic Development and Cultural Change*. 2026.
+
+***
+
+[Evidence-Based Decisions and Education Policymakers.](files/nakajima_policymaker.pdf)  
+*Harvard Ph.D. Dissertation, Chapter 3*. 2022.
+
+***
+
+[Promoting Parental Involvement in Schools: Evidence From Two Randomized Experiments.](files/parenting_mexico.pdf)  
+(with Barrera-Osorio, F., Gertler, P. & Patrinos, H.)  
+*National Bureau of Economic Research (NBER) Working Paper*. 2022.
 
 + Media coverage: [VoxDev](https://voxdev.org/topic/health-education/promoting-parental-involvement-schools-evidence-mexico), [VoxEU](https://voxeu.org/article/promoting-parental-involvement-schools), [FutureEd](https://www.future-ed.org/promoting-parental-involvement-in-schools), [The Hechinger Report](https://hechingerreport.org/proof-points-when-parents-got-involved-in-schools-kids-did-no-better/), [World Bank Blogs](https://blogs.worldbank.org/developmenttalk/promoting-parental-involvement-schools-evidence-mexico?cid=SHR_BlogSiteShare_EN_EXT) 
 
 ***
 
-[Long-Run Effects of Short-Term Grants in Early Childhood Education.](files/longrun_indonesia.pdf)
-
-***
-
-[Mama Knows (And Does) Best: Maternal Schooling Opportunities and Child Development in Indonesia.](files/mama_indonesia.pdf)  
-(with Hasan, A. & Rangel, M.)
+[Long-Run Effects of Short-Term Grants in Early Childhood Education.](files/longrun_indonesia.pdf)  
+*Harvard Ph.D. Dissertation, Chapter 1*. 2022.
 
 *** 
-### Peer-Reviewed Publications
 
 [Built to Last: Sustainability of Early Childhood Education Services in Rural Indonesia.](https://www.tandfonline.com/doi/full/10.1080/00220388.2021.1873283)   
 (with Hasan, A., Jung, H., Kinnell, A., Maika, A. & Pradhan, M.)  
@@ -90,11 +114,9 @@ output:
 
 *** 
 
-### Other Writing
-
 [A Practical Guide to Conducting Economic & Financial Analyses for Education Projects.](files/EFA_guidance_note.pdf)
   
-  + I wrote this guidance note for large-scale education projects when I worked at the World Bank (2014-2016). 
+  + This guidance note was developed for large-scale education projects when I worked at the World Bank. 
 
 &nbsp;
 
